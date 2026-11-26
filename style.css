@@ -1,0 +1,201 @@
+@import url(https://fonts.googleapis.com/css?family=Inter:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+:root{
+    --bg:#13151D;
+    --card-bg:#16171E;
+    --input-bg:#242832;
+    --secondary-btn:#1E222C;
+    --primary-text:#E4E6ED;
+    --secondary-text:#858895;
+    --card-border:#2A2D38;
+    --input-border:#292C36;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+html{
+    font-size:14pt;
+    font-family:Inter,sans-serif;
+}
+body{
+    min-height:100vh;
+    min-height:100dvh;
+    background-color:var(--bg);
+    color:var(--primary-text);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:2rem;
+}
+.timer-card{
+    display:flex;
+    flex-direction:column;
+    gap:1rem;
+    align-items:center;
+    text-align:center;
+    width:100%;
+    max-width:400px;
+    padding:1.5rem;
+    background-color:var(--card-bg);
+    border:2px solid var(--card-border);
+    border-radius:1rem;
+    overflow-x:hidden;
+    animation:fadeIn 500ms ease-out;
+}
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+.heading{
+    color:var(--secondary-text);
+}
+.progress-ring{
+    height:250px;
+    width:250px;
+    border-radius:50%;
+    border:15px solid var(--bg);
+}
+.current-progress{
+    height:100%;
+    width:100%;
+    border-radius:50%;
+    border:15px solid #748EFC;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.timer-content .time{
+    margin-bottom:10px;
+}
+.timer-content #status{
+    font-size:0.7rem;
+    color:var(--secondary-text);
+    letter-spacing:3px;
+}
+.time-inputs{
+    display:flex;
+    justify-content:center;
+    gap:1rem;
+}
+.time-field{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+.time-field input{
+    width:90px;
+    height:50px;
+    background-color:var(--secondary-btn);
+    border:1px solid var(--input-border);
+    border-radius:16px;
+    color:var(--secondary-text);
+    text-align:center;
+    font-family:inherit;
+    font-size:25px;
+    outline:none;
+    margin-bottom:10px;
+}
+.time-field label{
+    font-size:13px;
+    letter-spacing:1px;
+    color:var(--secondary-text);
+}
+.presets{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-bottom:10px;
+}
+.presets button{
+    padding:9px 19px;
+    background:transparent;
+    border:1px solid #292C36;
+    border-radius:25px;
+    color:#A0A2AD;
+    font-family:inherit;
+    font-size:12px;
+    font-weight:500;
+    cursor:pointer;
+    transition:background-color 200ms ease;
+}
+.presets button:hover{
+    background-color:#292C36EE;
+}
+.timer-controls{
+    width:100%;
+    display:flex;
+    gap:1rem;
+}
+.timer-controls button{
+    flex:1;
+    height:50px;
+    cursor:pointer;
+    border-radius:17px;
+    font-family:inherit;
+    font-size:0.9rem;
+    font-weight:700;
+    transition:transform 200ms ease;
+}
+.reset-btn{
+    background:#1E222C;
+    border:1px solid #292D39;
+    color:#E4E6ED;
+}
+.pause-btn{
+    border:none;
+    color:#111522;
+    background: linear-gradient(110deg,#748EFC,#A17AF5);
+}
+.timer-controls button:active{
+    transform:scale(0.95);
+}
+@media (max-width:500px){
+    html{
+        font-size:10pt;
+    }
+    body{
+        padding:1rem;
+    }
+    .timer-card{
+        width:100%;
+        padding:1rem;
+    }
+    .heading{
+        margin-top:10px;
+    }
+    .progress-ring{
+        width:200px;
+        height:200px;
+    }
+    .time{
+        font-size:2.6rem;
+    }
+    .time-field{
+        margin-bottom:10px;
+    }
+    .time-field input{
+        width:70px;
+        height:45px;
+    }
+    .time-field label{
+        font-size:11px;
+    }
+    .presets{
+        gap:6px;
+    }
+    .presets button{
+        padding:9px 13px;
+        font-size:10px;
+    }
+    .timer-controls button{
+        height:40px;
+        border-radius:1rem;
+        margin-bottom:8px;
+    }
+}

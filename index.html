@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Timer</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div class="timer-card">
+        <h3 class="heading">TIMER</h3>
+        <section class="progress-ring">
+            <div class="current-progress">
+                <div class="timer-content">
+                    <h1 class="time">10:00</h1>
+                    <p id="status">RUNNING</p>
+                </div>
+            </div>
+        </section>
+        <section class="time-inputs">
+            <div class="time-field">
+                <input type="number" value="0" id="hours">
+                <label>HOURS</label>
+            </div>
+            <div class="time-field">
+                <input type="number" value="0" id="minutes">
+                <label>MIN</label>
+            </div>
+            <div class="time-field">
+                <input type="number" value="0" id="seconds">
+                <label>SEC</label>
+            </div>
+        </section>
+        <section class="presets">
+            <button>1 MIN</button>
+            <button>5 MIN</button>
+            <button>10 MIN</button>
+            <button>15 MIN</button>
+        </section>
+        <section class="timer-controls">
+            <button class="reset-btn">Reset</button>
+            <button class="pause-btn">Pause</button>
+        </section>
+    </div>
+</body>
+
+</html>
